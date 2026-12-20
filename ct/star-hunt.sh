@@ -1,11 +1,10 @@
 #!/usr/bin/env bash
-# Test origin: tells the engine where to fetch install/star-hunt-install.sh from (remove before submitting to ProxmoxVED)
-_CS_DEFAULT_URL="https://raw.githubusercontent.com/StormRoBoT/star-hunt/main/proxmox"
+_CS_DEFAULT_URL="https://raw.githubusercontent.com/community-scripts/DevScripts/main"
 _cs_boot="${COMMUNITY_SCRIPTS_CORE_DIR:-$(dirname "${BASH_SOURCE[0]}")/../../core}/core/build.func"
 source "$_cs_boot" 2>/dev/null || source <(curl -fsSL "${COMMUNITY_SCRIPTS_CORE_URL:-https://raw.githubusercontent.com/community-scripts/core/main}/core/build.func")
 # Copyright (c) 2021-2026 community-scripts ORG
 # Author: Ajwad (StormRoBoT)
-# License: MIT | https://github.com/community-scripts/ProxmoxVE/raw/main/LICENSE
+# License: MIT | https://github.com/community-scripts/DevScripts/raw/main/LICENSE
 # Source: https://github.com/StormRoBoT/star-hunt
 
 APP="Star Hunt"
